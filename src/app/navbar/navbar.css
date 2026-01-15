@@ -1,0 +1,185 @@
+/* =====================
+   Logo & Brand
+   ===================== */
+
+/* Logo */
+.logo {
+  height: 120px;
+  width: 155px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.logo:hover {
+  transform: scale(1.2);
+}
+
+/* Brand Name */
+.brand-name {
+  font-weight: 600;
+  font-size: 2.0rem;
+  margin-right: 1.5rem;
+  color: #f6fcf7;
+  letter-spacing: 1px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* =====================
+   Navbar Links
+   ===================== */
+.navbar-nav .nav-link {
+  margin-right: 0.9rem;
+  font-weight: 600;
+  font-size: 18px;
+  color: #f4faf4;
+  transition: color 0.3s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #fafcfa;
+  transform: scale(1.05);
+}
+
+/* =====================
+   Dropdown Menu Styling
+   ===================== */
+.nav-item.dropdown .dropdown-menu {
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  padding: 0.5rem 0;
+  min-width: 200px;
+  transition: all 0.3s ease;
+}
+
+.nav-item.dropdown .dropdown-menu .dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #dee0de;
+  font-weight: 500;
+  padding: 8px 15px;
+  transition: background 0.3s, color 0.3s;
+  border-radius: 6px;
+}
+
+.nav-item.dropdown .dropdown-menu .dropdown-item:hover {
+  background-color: #e8f5e9;
+  color: #fbfffc;
+}
+
+/* Divider Styling */
+.dropdown-divider {
+  margin: 0.4rem 0;
+  border-top: 1px solid #c8e6c9;
+}
+
+/* =====================
+   Icons (User Icon)
+   ===================== */
+.nav-item.dropdown .bi-person {
+  font-size: 28px;
+  color: #fefffe;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.nav-item.dropdown .bi-person:hover {
+  transform: scale(1.2);
+  color: #ffffff;
+}
+
+/* =====================
+   User Dropdown Icon Animation
+   ===================== */
+.nav-item .dropdown-toggle[aria-expanded="true"] .bi-person {
+  transform: rotate(15deg);
+  color: #f6fff8;
+}
+
+/* =====================
+   Navbar Styling
+   ===================== */
+.navbar {
+  background-color: #050000;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+  padding: 0.5rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* =====================
+   Responsive Adjustments
+   ===================== */
+@media (max-width: 992px) {
+  .navbar-nav .nav-link {
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+
+  .nav-item .bi-person {
+    font-size: 22px;
+  }
+
+  .nav-item.dropdown .dropdown-menu {
+    padding: 0.3rem 0;
+  }
+}
+
+/* =====================
+   Cart & Wishlist (BLACK text + icon)
+   ===================== */
+.nav-item.dropdown
+.dropdown-menu
+.dropdown-item.cart-item,
+.nav-item.dropdown
+.dropdown-menu
+.dropdown-item.wishlist-item {
+  color: #000000;
+}
+
+.nav-item.dropdown
+.dropdown-menu
+.dropdown-item.cart-item i,
+.nav-item.dropdown
+.dropdown-menu
+.dropdown-item.wishlist-item i {
+  color: #000000;
+}
+
+.nav-item.dropdown
+.dropdown-menu
+.dropdown-item.cart-item:hover,
+.nav-item.dropdown
+.dropdown-menu
+.dropdown-item.wishlist-item:hover {
+  color: #000000;
+  background-color: #f1f1f1;
+}
+
+.nav-item.dropdown
+.dropdown-menu
+.dropdown-item.cart-item:hover i,
+.nav-item.dropdown
+.dropdown-menu
+.dropdown-item.wishlist-item:hover i {
+  color: #000000;
+}
+
+/* =====================
+   Active Link & Animation
+   ===================== */
+.navbar-nav .nav-link.active {
+  color: #fcfffc;
+  border-bottom: 2px solid #fdfffe;
+}
+
+.nav-item.dropdown .dropdown-menu.show {
+  animation: fadeIn 0.3s ease forwards;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
